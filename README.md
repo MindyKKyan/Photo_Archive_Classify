@@ -60,6 +60,8 @@ python -m photo_archive flatten --root /path/to/photos --all
 
 `--all` flattens year/month folders such as `2026/1Jan`, and also top-level month folders such as `12Dec`.
 
+The original standalone script is kept in `legacy/flatten_airdrop.py`. Prefer the command above for new use. The legacy `--all` option looks for year folders next to that script, so copy it into the photo library root before using `--all`.
+
 File a drop folder by capture date. Without `--apply`, the command only writes the plan.
 
 ```bash
